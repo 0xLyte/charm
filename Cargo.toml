@@ -9,7 +9,7 @@ readme = "README.md"
 homepage = "https://github.com/0xLyte/charm"
 repository = "https://github.com/0xLyte/charm"
 license = "MIT OR Apache-2.0"
-keywords = ["assembler", "disassembler", "arm", "aarch32", "arm64", "aarch64", "thumb"]
+keywords = ["assembler", "disassembler", "arm", "arm64", "thumb"]
 categories = ["encoding"]
 
 [dependencies]
